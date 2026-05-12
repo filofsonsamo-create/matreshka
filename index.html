@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Материалы</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+
+            /* переливающийся фон */
+            background: linear-gradient(
+                -45deg,
+                #ff00cc,
+                #3333ff,
+                #00ffee,
+                #ff66aa
+            );
+
+            background-size: 400% 400%;
+            animation: gradient 12s ease infinite;
+        }
+
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .center {
+            text-align: center;
+            font-size: 24px;
+            line-height: 2;
+            padding: 40px;
+
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+
+            border-radius: 20px;
+            color: white;
+
+            box-shadow: 0 0 30px rgba(0,0,0,0.3);
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="center">
+        <div>Материалы:</div>
+
+        <div>
+            <a href="https://bigenc.ru/c/matrioshka-6f0147" target="_blank">
+                https://bigenc.ru/c/matrioshka-6f0147
+            </a>
+        </div>
+
+        <div>
+            <a href="https://www.culture.ru/s/vopros-otvet/matreshka/" target="_blank">
+                https://www.culture.ru/s/vopros-otvet/matreshka/
+            </a>
+        </div>
+
+        <div>
+            <a href="https://foxford.ru/wiki/okruzhayuschiy-mir/russkaya-matryoshka" target="_blank">
+                https://foxford.ru/wiki/okruzhayuschiy-mir/russkaya-matryoshka
+            </a>
+        </div>
+
+        <div>
+            <a href="https://museum-sp.ru/exposition/russian_matryoshka/" target="_blank">
+                https://museum-sp.ru/exposition/russian_matryoshka/
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
